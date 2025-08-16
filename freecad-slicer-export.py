@@ -12,7 +12,7 @@ def run_slicer(filepath, temp_dir):
 selection = FreeCADGui.Selection.getSelection()
 if selection:
     temp_dir = tempfile.mkdtemp()
-    
+    obj = selection[0]
     filename = obj.Label.replace(" ", "_") + ".stl"
     path = os.path.join(temp_dir, filename)
 
