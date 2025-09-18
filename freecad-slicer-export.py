@@ -5,7 +5,7 @@ import FreeCAD, FreeCADGui, Mesh, subprocess, os, tempfile, shutil, threading
 ## Run FreeCAD.ParamGet("User parameter:BaseApp/Preferences/SlicerMacro").SetString("SlicerCommand", "custom-slicer")
 ## Now you should be able to get 'custom-slicer' with FreeCAD.ParamGet("User parameter:BaseApp/Preferences/SlicerMacro").GetString("SlicerCommand", "")
 
-slicers = ["orca-slicer", "prusa-slicer"]
+slicers = ["prusa-slicer", "orca-slicer"]
 
 def get_slicer_path():
     param = FreeCAD.ParamGet("User parameter:BaseApp/Preferences/SlicerMacro")
